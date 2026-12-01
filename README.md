@@ -11,7 +11,7 @@
 | 当前版本 | Agent **v2.0.4**；回归资产 **v1.4.0 / 43 例** |
 | 主要领域 | Innovus netlist → GDS、时序与 ECO、DRC/LVS、IR/EM、数模接口 |
 | 脚本能力 | Tcl / Python / Shell 生成、双文件交付、正常/边界/失败路径验证 |
-| 开源许可 | **CC0 1.0 Universal** |
+| 开源许可 | **MIT License** |
 
 ### 功能简介
 
@@ -42,7 +42,7 @@
 - [安装与使用](https://github.com/zedXxz/chip_station#安装与使用)
 - [完整更新说明](https://github.com/zedXxz/chip_station#主要更新)
 - [验证状态与边界](https://github.com/zedXxz/chip_station#验证状态与边界)
-- [CC0 1.0 许可证](https://github.com/zedXxz/chip_station/blob/main/LICENSE)
+- [MIT 许可证](https://github.com/zedXxz/chip_station/blob/main/LICENSE)
 
 ---
 

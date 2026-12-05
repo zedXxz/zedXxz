@@ -2,16 +2,26 @@
 
 芯片后端、物理设计与 EDA 自动化工程师。关注 Innovus 物理实现、时序收敛、签核协同，以及 Tcl / Python / Shell 流程工具。
 
+## 个人简介
+
+- 毕业于 **山东大学（SDU）** 集成电路学院，微电子科学与工程 本科。
+- 曾经外包 **华为（Huawei）** 与 **联发科（MediaTek）**，从事数字后端物理设计。
+- 具备 3 / 7 / 14 / 28nm 流片经验。
+- 数字实现以 Innovus 为唯一平台，签核侧使用 PrimeTime / StarRC / RedHawk / Calibre。
+- 持续把 LLM / Agent 引入后端流程：自建芯片后端领域 Agent「芯站」及配套结构化知识库。
+
+> Graduated from Shandong University (SDU); previously worked at Huawei and MediaTek on digital backend physical design.
+
 ## 当前开源项目：芯站 Chip Station
 
-**面向芯片后端物理设计、EDA 答疑与脚本验证的 WorkBuddy Agent。**
+**面向芯片后端物理设计、EDA 答疑与脚本验证的 Agent。**
 
-| 项目信息 | 内容 |
-|---|---|
-| 当前版本 | Agent **v2.0.4**；回归资产 **v1.4.0 / 43 例** |
+| 项目信息 | 内容                                               |
+| ---- | ------------------------------------------------ |
+| 当前版本 | Agent **v2.0.4**；回归资产 **v1.4.0 / 43 例**          |
 | 主要领域 | Innovus netlist → GDS、时序与 ECO、DRC/LVS、IR/EM、数模接口 |
-| 脚本能力 | Tcl / Python / Shell 生成、双文件交付、正常/边界/失败路径验证 |
-| 开源许可 | **MIT License** |
+| 脚本能力 | 高正确率答疑，内置大量知识库内容。<br />高可用性代码，内置可验证环境脚本          |
+| 开源许可 | **MIT License**                                  |
 
 ### 功能简介
 
@@ -46,4 +56,4 @@
 
 ---
 
-最近更新：2026-12-01。
+最近更新：2026-12-05。
